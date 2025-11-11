@@ -1,0 +1,210 @@
+/* ===============================
+   Reset & Base
+================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===============================
+   Navbar
+================================= */
+.navbar {
+    background-color: #007bff;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    padding: 0.8rem 1rem;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.4rem;
+    color: #fff !important;
+}
+
+.navbar .btn {
+    font-size: 0.85rem;
+}
+
+/* ===============================
+   Cards (Dashboard, Berita)
+================================= */
+.card {
+    border-radius: 0.6rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    background-color: #fff;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+.card-body h4,
+.card-body h5,
+.card-body h6 {
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.card-body p {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+/* ===============================
+   Tables
+================================= */
+.table {
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.table thead {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: 600;
+}
+
+.table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.table td, .table th {
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* ===============================
+   Buttons
+================================= */
+.btn-primary {
+    background-color: #007bff;
+    border: none;
+    border-radius: 0.4rem;
+    transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+    border: none;
+    border-radius: 0.4rem;
+}
+
+.btn-outline-primary {
+    border-radius: 0.4rem;
+    border: 1px solid #007bff;
+    color: #007bff;
+}
+
+.btn-outline-primary:hover {
+    background-color: #007bff;
+    color: #fff;
+}
+
+/* ===============================
+   Badges (Status)
+================================= */
+.badge {
+    padding: 0.45em 0.75em;
+    font-size: 0.85rem;
+    border-radius: 0.4rem;
+}
+
+.badge-secondary { background-color: #6c757d; }
+.badge-warning   { background-color: #ffc107; color: #212529; }
+.badge-success   { background-color: #28a745; }
+
+/* ===============================
+   Forms
+================================= */
+.form-select,
+.form-control,
+textarea {
+    border-radius: 0.4rem;
+    box-shadow: none;
+    border: 1px solid #ced4da;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-select:focus,
+.form-control:focus,
+textarea:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.25);
+    outline: none;
+}
+
+/* ===============================
+   Berita Cards
+================================= */
+.card-img-top {
+    border-top-left-radius: 0.6rem;
+    border-top-right-radius: 0.6rem;
+    object-fit: cover;
+    height: 150px;
+    width: 100%;
+}
+
+.card-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #222;
+}
+
+.card-text {
+    font-size: 0.85rem;
+    color: #555;
+}
+
+/* ===============================
+   Alerts
+================================= */
+.alert {
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* ===============================
+   Headings
+================================= */
+h2, h3, h4, h5 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #222;
+}
+
+/* ===============================
+   Responsiveness
+================================= */
+@media (max-width: 768px) {
+    .card-body h4, .card-body h5 {
+        font-size: 1rem;
+    }
+    .table {
+        font-size: 0.85rem;
+    }
+}
+
+/* ===============================
+   Footer
+================================= */
+footer {
+    background-color: #007bff;
+    color: #fff;
+    padding: 1rem 0;
+    text-align: center;
+}
