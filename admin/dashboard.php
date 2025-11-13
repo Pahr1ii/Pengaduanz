@@ -14,7 +14,7 @@ $proses = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) AS total FR
 $selesai = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) AS total FROM pengaduan WHERE status='Selesai'"))['total'];
 $total_user = mysqli_fetch_assoc(mysqli_query($koneksi, "SELECT COUNT(*) AS total FROM users WHERE role='user'"))['total'];
 
-// Berita terbaru (4 berita terakhir)
+// Berita terbaru
 $berita = mysqli_query($koneksi, "SELECT * FROM berita ORDER BY tanggal DESC LIMIT 4");
 ?>
 
@@ -23,15 +23,31 @@ $berita = mysqli_query($koneksi, "SELECT * FROM berita ORDER BY tanggal DESC LIM
 <head>
   <meta charset="UTF-8">
   <title>Dashboard Admin | SMPM</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    footer {
+      margin-top: auto;
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 12px 0;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
 <body class="bg-light">
 
 <!-- Navbar -->
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">Admin SMPM</a>
-    <div class="d-flex">
+    <a class="navbar-brand fw-bold" href="#">Admin SMPM</a>
+    <div class="d-flex gap-2">
+      <a href="data_user.php" class="btn btn-light btn-sm">Kelola User</a>
       <a href="../auth/logout.php" class="btn btn-danger btn-sm">Logout</a>
     </div>
   </div>
@@ -103,7 +119,7 @@ $berita = mysqli_query($koneksi, "SELECT * FROM berita ORDER BY tanggal DESC LIM
         $pengaduan = mysqli_query($koneksi, "
           SELECT p.*, u.nama 
           FROM pengaduan p 
-          JOIN users u ON p.user_id=u.id 
+          JOIN users u ON p.user_id = u.id 
           ORDER BY p.tanggal DESC LIMIT 5
         ");
         if (mysqli_num_rows($pengaduan) > 0):
@@ -139,7 +155,6 @@ $berita = mysqli_query($koneksi, "SELECT * FROM berita ORDER BY tanggal DESC LIM
           <div class="card shadow-sm h-100">
             <?php
               $path_gambar = $row['gambar'];
-              // Cegah path ganda seperti uploads/uploads/...
               if (!str_starts_with($path_gambar, 'uploads/')) {
                   $path_gambar = 'uploads/' . $path_gambar;
               }
@@ -161,8 +176,15 @@ $berita = mysqli_query($koneksi, "SELECT * FROM berita ORDER BY tanggal DESC LIM
   </div>
 
   <div class="text-end">
-      <a href="berita.php" class="btn btn-outline-primary btn-sm">Lihat Semua Berita</a>
+    <a href="berita.php" class="btn btn-outline-primary btn-sm">Lihat Semua Berita</a>
   </div>
-</div> <!-- /container -->
+</div>
+
+<!-- 🔹 Footer -->
+<footer class="bg-primary text-white text-center py-3 mt-4">
+  <small>© <?= date('Y') ?> Sistem Pengaduan Masyarakat - SMPM</small>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

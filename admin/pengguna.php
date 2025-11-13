@@ -13,7 +13,7 @@ $users = mysqli_query($koneksi, "SELECT * FROM users WHERE role='user'");
 <head>
     <meta charset="UTF-8">
     <title>Kelola Users</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
     <div class="container">

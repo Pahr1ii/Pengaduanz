@@ -21,7 +21,7 @@ $berita = mysqli_query($koneksi, "SELECT * FROM berita ORDER BY tanggal DESC LIM
 <head>
   <meta charset="UTF-8">
   <title>Dashboard Pengguna | SMPM</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
@@ -95,5 +95,10 @@ $berita = mysqli_query($koneksi, "SELECT * FROM berita ORDER BY tanggal DESC LIM
     <a href="berita.php" class="btn btn-outline-primary btn-sm">Lihat Semua Berita</a>
   </div>
 </div>
+
+<footer class="bg-primary text-white text-center py-3 mt-4">
+  <small>© <?= date('Y') ?> Sistem Pengaduan Masyarakat - SMPM</small>
+</footer>
+
 </body>
 </html>

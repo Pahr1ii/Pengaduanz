@@ -54,7 +54,7 @@ $berita = mysqli_query($koneksi, "SELECT * FROM berita ORDER BY tanggal DESC");
 <head>
     <meta charset="UTF-8">
     <title>Kelola Berita - Admin</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body class="bg-light">
 <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
