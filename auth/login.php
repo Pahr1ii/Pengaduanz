@@ -34,6 +34,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   <meta charset="UTF-8">
   <title>Login | SMPM</title>
   <link rel="stylesheet" href="../assets/style.css">
+  <style>
+     * {
+            margin: 20px;
+            padding: 0;
+        }
+  </style>
 </head>
 <body class="bg-light">
 <div class="container mt-5">
