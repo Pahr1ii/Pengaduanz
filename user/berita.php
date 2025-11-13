@@ -13,24 +13,6 @@ $berita = mysqli_query($koneksi, "SELECT * FROM berita ORDER BY tanggal DESC");
     <title>Berita Terkini</title>
     <link rel="stylesheet" href="../assets/style.css">
 
-    <style>
-        body {
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-            background-color: #f8f9fa;
-        }
-        main {
-            flex: 1;
-        }
-        footer {
-            background-color: #003366;
-            color: white;
-            text-align: center;
-            padding: 12px 0;
-            margin-top: auto;
-        }
-    </style>
 </head>
 <body>
 
